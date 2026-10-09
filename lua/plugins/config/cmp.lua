@@ -109,13 +109,13 @@ function M.setup()
 
 	cmp.event:on("confirm_done", cmp_autopairs.on_confirm_done({ map_char = { tex = "" } }))
 
-	local jdtls = require("jdtls")
-	local capabilities = require("cmp_nvim_lsp").default_capabilities()
-
-	jdtls.start_or_attach({
-		-- tus otras opciones aquí...
-		capabilities = capabilities,
-	})
+	-- local jdtls = require("jdtls")
+	-- local capabilities = require("cmp_nvim_lsp").default_capabilities()
+	--
+	-- jdtls.start_or_attach({
+	-- 	-- tus otras opciones aquí...
+	-- 	capabilities = capabilities,
+	-- })
 	-- Set configuration for specific filetype.
 	cmp.setup.filetype("gitcommit", {
 		sources = cmp.config.sources({
